@@ -3,7 +3,7 @@
 Studente ITS in **A.I. & Data Analysis** all'ITS Academy Steve Jobs di Catania. Mi occupo di analisi dei dati, automazione e applicazioni per il territorio.
 
 ### 🥇 Riconoscimenti 2026
-- **1° posto al GAIA Appathon 2026** con [Friskura](https://github.com/DarkFri/friskura-dati): navigatore pedonale all'ombra per il centro storico di Catania.
+- **1° posto al GAIA Appathon 2026** (premio di 5.000 €) con [Friskura](https://github.com/DarkFri/friskura-dati): navigatore pedonale all'ombra per il centro storico di Catania.
 - **1° posto alla Culture Data Challenge** (Square Heritage 2026) con [GapLab](https://github.com/DarkFri/gaplab-culture-data): attenzione online e visitatori reali dei luoghi della cultura siciliani.
 
 ### 📂 Progetti
